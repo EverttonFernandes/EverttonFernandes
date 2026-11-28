@@ -103,25 +103,45 @@ O primeiro grupo destaca **tecnologias e práticas que já apliquei**; o segundo
 
 ## 📌 Projetos em destaque
 
-### <a href="https://github.com/EverttonFernandes/ingestao-busca-semantica-langchain-pgvector-postgresql">01 · RAG e busca semântica</a>
+### <a href="https://github.com/EverttonFernandes/skill-eval-self-harness">01 · Skill Eval Self-Harness (SESH)</a>
 
-<img src="https://img.shields.io/badge/Projeto-conclu%C3%ADdo-16856D?style=flat-square" alt="Projeto concluído" /> <img src="https://img.shields.io/badge/Python%20%C2%B7%20LangChain%20%C2%B7%20PostgreSQL%20%C2%B7%20pgvector-244B73?style=flat-square" alt="Python, LangChain, PostgreSQL e pgvector" />
+<img src="https://img.shields.io/badge/Status-Em%20desenvolvimento-7259B1?style=flat-square" alt="Em desenvolvimento" /> <img src="https://img.shields.io/badge/Python-244B73?style=flat-square" alt="Python" /> <img src="https://img.shields.io/badge/Skill%20Engineering-216BB0?style=flat-square" alt="Skill Engineering" /> <img src="https://img.shields.io/badge/Eval%20Engineering-216BB0?style=flat-square" alt="Eval Engineering" /> <img src="https://img.shields.io/badge/Harness%20Engineering-216BB0?style=flat-square" alt="Harness Engineering" />
 
-Da ingestão de documentos à recuperação vetorial e geração de respostas ancoradas nas fontes. Projeto executável, com testes e instruções para reproduzir.
+Iniciativa autoral de Engenharia de IA voltada à **criação, avaliação, evolução autônoma e distribuição centralizada de Skills para AI Coding Agents**.
 
-### <a href="https://github.com/EverttonFernandes/clinic-ai-plataform">02 · Clínica IA — System Design e laboratório</a>
+A proposta combina Eval-driven Development, Progressive Disclosure, Conditional Details, Champion/Challenger, orquestração determinística em Python, Quality Gates e Human-in-the-Loop.
 
-<img src="https://img.shields.io/badge/Status-arquitetura%20e%20implementa%C3%A7%C3%A3o%20em%20evolu%C3%A7%C3%A3o-7259B1?style=flat-square" alt="Arquitetura e implementação em evolução" /> <img src="https://img.shields.io/badge/Agentes%20%C2%B7%20RAG%20%C2%B7%20Multi--tenant%20%C2%B7%20AI%20Gateway-244B73?style=flat-square" alt="Agentes, RAG, multi-tenant e AI Gateway" />
+O objetivo é estabelecer um ecossistema de conhecimento continuamente aprimorado, orientado por evidências mensuráveis de qualidade, preservação de comportamentos, eficiência de tokens, custo e governança, com evolução periódica via GitHub Actions e adoção versionada pelos projetos consumidores.
 
-Estudo autoral de arquitetura para uma plataforma de atendimento e agendamento com IA: **System Design, diagramas, especificações, segurança, observabilidade, evals e harness de execução**. A implementação está em evolução; uso o projeto como **laboratório prático de Engenharia de IA**, sem apresentá-lo como produto em operação.
+> **Create. Evaluate. Self-Improve. Govern. Distribute.**
 
-### <a href="https://github.com/EverttonFernandes/skill-eval-self-harness">03 · Skill Eval Self-Harness (SESH)</a>
+---
 
-<img src="https://img.shields.io/badge/AI%20Engineering-216BB0?style=flat-square" alt="AI Engineering" /> <img src="https://img.shields.io/badge/Python%20·%20Skill%20Engineering%20·%20Eval%20Engineering%20·%20Harness%20Engineering-244B73?style=flat-square" alt="Python, Skill Engineering, Eval Engineering e Harness Engineering" />
+### <a href="https://github.com/EverttonFernandes/clinic-ai-plataform">02 · Clinic AI — Intelligent Healthcare Platform</a>
 
-Plataforma de **criação, avaliação e evolução autônoma de Skills para AI Coding Agents**, fundamentada em Eval-driven Development, Champion/Challenger, orquestração determinística, Quality Gates e Human-in-the-Loop, com proposta de versionamento e distribuição centralizada de conhecimento.
+<img src="https://img.shields.io/badge/Status-Em%20desenvolvimento-7259B1?style=flat-square" alt="Em desenvolvimento" /> <img src="https://img.shields.io/badge/Agentic%20AI-216BB0?style=flat-square" alt="Agentic AI" /> <img src="https://img.shields.io/badge/RAG-216BB0?style=flat-square" alt="RAG" /> <img src="https://img.shields.io/badge/System%20Design-244B73?style=flat-square" alt="System Design" /> <img src="https://img.shields.io/badge/Multi--tenant-244B73?style=flat-square" alt="Multi-tenant" /> <img src="https://img.shields.io/badge/AI%20Gateway-244B73?style=flat-square" alt="AI Gateway" />
 
-**Status:** Em desenvolvimento.
+Projeto autoral de arquitetura e Engenharia de IA para uma **plataforma inteligente de atendimento e agendamento no domínio da saúde**.
+
+A arquitetura explora orquestração de agentes, workflows, gerenciamento de contexto e estado, RAG, AI Gateway, isolamento multi-tenant, segurança, observabilidade, Evals e Harness Engineering.
+
+Desenvolvido como um laboratório prático de Engenharia de IA, com decisões arquiteturais documentadas, System Design, diagramas e especificações, priorizando confiabilidade, segurança, governança e evolução incremental.
+
+> **Designing intelligent, reliable and secure AI systems.**
+
+---
+
+### <a href="https://github.com/EverttonFernandes/ingestao-busca-semantica-langchain-pgvector-postgresql">03 · RAG — Semantic Search & Knowledge Retrieval</a>
+
+<img src="https://img.shields.io/badge/Status-Conclu%C3%ADdo-16856D?style=flat-square" alt="Concluído" /> <img src="https://img.shields.io/badge/Python-244B73?style=flat-square" alt="Python" /> <img src="https://img.shields.io/badge/LangChain-216BB0?style=flat-square" alt="LangChain" /> <img src="https://img.shields.io/badge/PostgreSQL-244B73?style=flat-square" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/pgvector-244B73?style=flat-square" alt="pgvector" /> <img src="https://img.shields.io/badge/Docker-244B73?style=flat-square" alt="Docker" /> <img src="https://img.shields.io/badge/pytest-244B73?style=flat-square" alt="pytest" />
+
+Implementação prática de **Retrieval-Augmented Generation (RAG) e busca semântica**, abrangendo ingestão de documentos, chunking, embeddings, armazenamento vetorial, recuperação por similaridade de cosseno e geração de respostas contextualizadas nas fontes.
+
+O projeto explora a integração entre LLMs e bases de conhecimento externas, com foco em recuperação semântica, fundamentação das respostas, testes automatizados e reprodutibilidade.
+
+Desenvolvido no MBA em Engenharia de Software com IA da Full Cycle.
+
+> **Connecting language models to external knowledge.**
 
 ---
 
