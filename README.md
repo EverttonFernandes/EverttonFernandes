@@ -115,11 +115,13 @@ Da ingestão de documentos à recuperação vetorial e geração de respostas an
 
 Estudo autoral de arquitetura para uma plataforma de atendimento e agendamento com IA: **System Design, diagramas, especificações, segurança, observabilidade, evals e harness de execução**. A implementação está em evolução; uso o projeto como **laboratório prático de Engenharia de IA**, sem apresentá-lo como produto em operação.
 
-### <a href="https://github.com/EverttonFernandes/Digital-Bank-API">03 · Digital Bank API</a>
+### <a href="https://github.com/EverttonFernandes/skill-eval-self-harness">03 · Skill Eval Self-Harness (SESH)</a>
 
-<img src="https://img.shields.io/badge/Projeto-backend-216BB0?style=flat-square" alt="Projeto backend" /> <img src="https://img.shields.io/badge/Java%20%C2%B7%20Spring%20Boot%20%C2%B7%20PostgreSQL%20%C2%B7%20CI-244B73?style=flat-square" alt="Java, Spring Boot, PostgreSQL e CI" />
+<img src="https://img.shields.io/badge/AI%20Engineering-216BB0?style=flat-square" alt="AI Engineering" /> <img src="https://img.shields.io/badge/Python%20·%20Skill%20Engineering%20·%20Eval%20Engineering%20·%20Harness%20Engineering-244B73?style=flat-square" alt="Python, Skill Engineering, Eval Engineering e Harness Engineering" />
 
-API bancária com **transferências transacionais, lock pessimista, contratos REST, OpenAPI e testes automatizados**.
+Plataforma de **criação, avaliação e evolução autônoma de Skills para AI Coding Agents**, fundamentada em Eval-driven Development, Champion/Challenger, orquestração determinística, Quality Gates e Human-in-the-Loop, com proposta de versionamento e distribuição centralizada de conhecimento.
+
+**Status:** Em desenvolvimento.
 
 ---
 
